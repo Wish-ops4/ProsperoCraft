@@ -322,3 +322,20 @@ The supplied prompt explicitly says to stop after Phase A for these conditions:
 
 No decision has been presumed. The plan and disabled draft can be published now;
 implementation and physical validation remain outstanding.
+
+## Owner decisions recorded — 17 December 2026
+
+The repository owner answered the four Phase B questions above:
+
+1. Allowed: NeoForge's upstream patched client output in its separate cache, with
+   the original official `client.jar` kept intact and verified.
+2. Allowed: the NeoForge-only fresh-process handoff, preserving the Vanilla/Fabric
+   JVM option tables and normal authentication checks.
+3. Allowed: 26.1.x NeoForge through the existing Zink renderer, under a new
+   explicit mode.
+4. Allowed: beta-only 26.1 and 26.1.1 loader builds, shown with a visible Beta label.
+
+These decisions authorize design and implementation work only. NeoForge stays
+"Coming soon" in the launcher until implementation and physical PS5 validation
+are complete. No release, prerelease or Store action is implied. Implementation
+order relative to the 1.21.x work is still to be confirmed by the owner.
